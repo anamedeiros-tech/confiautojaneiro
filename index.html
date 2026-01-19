@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Confiauto - Plano de Ação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --confiauto-orange: #f97316;
+            --confiauto-black: #000000;
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #000000; 
+            color: #e2e8f0;
+        }
+
+        .dark-card {
+            background-color: #111111;
+            border: 1px solid #222222;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+        }
+
+        .checkbox-custom:checked + label {
+            text-decoration: line-through;
+            color: #64748b;
+        }
+
+        .status-badge {
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .score-pill {
+            background: rgba(249, 115, 22, 0.1);
+            color: #f97316;
+            border: 1px solid rgba(249, 115, 22, 0.3);
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-weight: 800;
+        }
+
+        .pulse-border {
+            border: 2px solid var(--confiauto-orange);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(249, 115, 22, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--confiauto-orange);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Navegação Superior -->
+    <nav class="bg-black border-b border-zinc-800 px-6 py-5">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div>
+                    <span class="font-extrabold text-2xl tracking-tighter text-white uppercase">Confi<span class="text-orange-600">auto</span></span>
+                    <p class="text-[10px] font-bold text-zinc-500 tracking-[0.3em] -mt-1 uppercase">Automóveis</p>
+                </div>
+            </div>
+            <div class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em] border border-orange-500/30 px-3 py-1 rounded">
+                Estratégia G30
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl mx-auto w-full px-4 py-8">
+        
+        <!-- DESTAQUE MÁXIMO: Pit Stop G30 Pro -->
+        <div class="mb-8 bg-zinc-900 border border-orange-500/50 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6 pulse-border">
+            <div class="flex items-center gap-5">
+                <div class="bg-orange-600 p-4 rounded-xl text-white shadow-lg shadow-orange-900/20">
+                    <i class="fas fa-star text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em]">Evento Prioritário</p>
+                    <h2 class="text-2xl font-black text-white uppercase tracking-tighter italic">Pit Stop G30 Pro</h2>
+                    <p class="text-zinc-400 text-sm font-medium">Treinamento Presencial Intensivo</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right bg-black/40 px-6 py-3 rounded-xl border border-zinc-800">
+                <p class="text-xl font-black text-orange-500 uppercase tracking-tighter">27 e 28 de Janeiro</p>
+                <p class="text-[10px] text-zinc-500 uppercase tracking-widest font-bold">Equipe Confirmada: Maikon, Lucas e Bia</p>
+            </div>
+        </div>
+
+        <!-- Secção de Cabeçalho -->
+        <header class="mb-10 text-center">
+            <h1 class="text-3xl font-extrabold text-white tracking-tight mb-2 uppercase italic">Planejamento Estratégico I Confiauto</h1>
+            <p class="text-zinc-400 font-medium italic">Evolução PPL: Crescimento em Processos e Performance</p>
+        </header>
+
+        <!-- Métricas de Evolução PPL -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Marketing</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">7.1</span>
+                    <span class="text-[10px] text-emerald-500 font-bold uppercase">▲ 3.4</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Comercial</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">7.4</span>
+                    <span class="text-[10px] text-emerald-500 font-bold uppercase">▲ 4.9</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Operacional</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">8.0</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Financeiro</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">9.0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conteúdo Principal: Plano de Ação -->
+        <div class="dark-card rounded-2xl overflow-hidden border border-zinc-800">
+            <div class="p-6 border-b border-zinc-800 bg-zinc-900/50 flex items-center justify-between">
+                <h2 class="text-xl font-black text-white flex items-center gap-3 uppercase tracking-tight">
+                    <i class="fas fa-rocket text-orange-500"></i> Plano de Ação Prioritário
+                </h2>
+            </div>
+            
+            <div class="p-4 space-y-2">
+                <!-- Prazo Lucas -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800 border-orange-500/30 bg-orange-500/5">
+                    <input type="checkbox" id="t_lucas" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_lucas" class="flex-1 cursor-pointer">
+                        <span class="block text-orange-500 font-bold uppercase text-xs tracking-widest italic">Prazo Decisivo - Lucas</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic">Apresentar resultados consistentes até a sexta-feira antes do Carnaval.</span>
+                    </label>
+                    <span class="status-badge bg-orange-600 text-white border border-orange-500">CRÍTICO</span>
+                </div>
+
+                <!-- Alinhamento Pré-vendas -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_giovana" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_giovana" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest">Treinamento de Pré-vendas (Dia 22 às 10h)</span>
+                        <span class="text-zinc-500 text-sm italic">Alinhamento com Lucas e Bia sobre a transição de papéis (Fim do SDR).</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">COMERCIAL</span>
+                </div>
+
+                <!-- Capacitação Renave -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_renave" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_renave" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest">Treinamento Operacional - Renave</span>
+                        <span class="text-zinc-500 text-sm italic">Maikon assistir vídeo resumo (8 min) enviado pela Carol para entender o fluxo.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">OPERACIONAL</span>
+                </div>
+
+                <!-- Estratégia Lives -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_lives" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_lives" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest">Estratégia de Lives (Março + Verão)</span>
+                        <span class="text-zinc-500 text-sm italic">Espaçar lives regulares; preparar teste de live de verão com foco regional.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">MARKETING</span>
+                </div>
+
+                <!-- Feedback Patrick -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_rh" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_rh" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest">Implementação de Material RH (Patrick)</span>
+                        <span class="text-zinc-500 text-sm italic">Aplicar orientações do RH para desenvolvimento de segurança e postura do Lucas.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">RH</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alocação de Foco -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-orange-600 flex items-center justify-center font-bold text-xs shadow-lg shadow-orange-900/20">MC</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Maikon Castro: Liderança</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Foco na gestão da equipe de vendas, cobrando "o jogo da ligação" e monitorando metas individuais da Bia e Lucas.</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-zinc-700 flex items-center justify-center font-bold text-xs">LB</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Lucas & Bia: Vendas</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Foco em vendas online e presencial ponta a ponta. Atendimento humanizado e agendamento proativo.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-auto text-center text-zinc-600 text-[10px] py-8 uppercase tracking-[0.2em]">
+        <p>Dashboard de Alta Performance | Confi<span class="text-orange-500">auto</span> Strategic View</p>
+    </footer>
+
+</body>
+</html>
